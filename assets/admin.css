@@ -1,0 +1,182 @@
+/* Axle License Tracker: layout that only this plugin needs. Plugins > Licenses, the Plugins column and the dashboard widget. */
+.axle-license-pills {
+	display: inline-flex;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+
+.axle-license-pill-link {
+	text-decoration: none;
+}
+
+.axle-license-wrap .axle-license-inline-form {
+	display: inline;
+}
+
+.axle-license-filters {
+	margin: 8px 0 12px;
+	clear: both;
+	padding-top: 8px;
+}
+
+.axle-license-table td {
+	vertical-align: top;
+}
+
+.axle-license-table .column-name {
+	width: 30%;
+}
+
+.axle-license-table .column-cost,
+.axle-license-table .column-renews {
+	width: 11%;
+}
+
+.axle-license-table .row-actions span {
+	white-space: nowrap;
+}
+
+/* Core shows row actions on hover; below 783 px there is no hover on a phone or a narrow window, so show them. */
+@media screen and (max-width: 782px) {
+	.axle-license-table .row-actions {
+		position: static;
+	}
+
+	.axle-license-table .column-name,
+	.axle-license-table .column-cost,
+	.axle-license-table .column-renews {
+		width: auto;
+	}
+}
+
+.axle-license-table .axle-license-meta {
+	display: inline-block;
+	margin-top: 2px;
+}
+
+.axle-license-more {
+	margin-top: 12px;
+	border-top: 1px solid var(--axle-line, #dcdcde);
+	padding-top: 12px;
+}
+
+.axle-license-more > summary {
+	cursor: pointer;
+	font-weight: 600;
+	padding: 4px 0;
+}
+
+.axle-license-renewed-notice .axle-license-renewed-link {
+	margin-left: 8px;
+	vertical-align: baseline;
+}
+
+.axle-license-blocked-update {
+	display: block;
+	margin-top: 4px;
+}
+
+.axle-license-muted {
+	color: var(--axle-muted);
+	font-size: 12px;
+}
+
+.axle-license-src {
+	color: var(--axle-muted);
+	font-size: 11px;
+	font-style: italic;
+}
+
+.axle-license-warn {
+	color: var(--axle-warning-text);
+	font-size: 12px;
+}
+
+.axle-license-ignored td {
+	opacity: 0.85;
+}
+
+.axle-license-detected {
+	max-width: 900px;
+}
+
+.axle-license-error {
+	color: var(--axle-error-text);
+	margin: 4px 0 0;
+}
+
+.axle-license-edit input[aria-invalid="true"],
+.axle-license-edit select[aria-invalid="true"] {
+	border-color: var(--axle-error-line);
+}
+
+#dashboard-widgets .axle-license-widget li > a {
+	text-decoration: underline;
+}
+
+.axle-license-widget h3 {
+	margin: 12px 0 6px;
+	font-weight: 600;
+}
+
+.axle-license-widget ul {
+	margin: 0;
+}
+
+.column-axle_license_tracker {
+	width: 13em;
+}
+
+.axle-license-edit .axle-license-short {
+	width: 11em;
+}
+
+.axle-license-wrap .axle-license-spinner {
+	float: none;
+	margin: 0 0 0 4px;
+}
+
+.axle-license-wrap .axle-license-plain-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.axle-license-wrap .axle-license-plain-list li {
+	margin: 0 0 4px;
+}
+
+.axle-license-wrap .axle-license-hub-form .axle-license-short,
+.axle-license-wrap .axle-license-feed-url {
+	max-width: 100%;
+}
+
+/* Screen-reader text is absolutely positioned. In a scroll box that is not positioned it escapes the box
+   and widens the page on WordPress 6.6, so the box is the containing block. */
+.axle-license-wrap .axle-scroll {
+	position: relative;
+}
+
+.axle-license-wrap .axle-license-confirm[hidden],
+.axle-license-wrap [hidden] {
+	display: none;
+}
+
+.axle-license-wrap .axle-license-sites-table .axle-confirm {
+	margin: var(--axle-space) 0 0;
+}
+
+.axle-license-wrap .axle-license-steps-dismiss {
+	margin: calc(var(--axle-space) * 2) 0 0;
+}
+
+.axle-license-wrap .axle-license-feed-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--axle-space);
+	align-items: flex-start;
+}
+
+.axle-license-wrap .axle-license-left-out h3 {
+	margin: calc(var(--axle-space) * 2) 0 var(--axle-space);
+}
